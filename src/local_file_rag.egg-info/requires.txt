@@ -1,0 +1,14 @@
+faiss-cpu
+sentence-transformers
+tiktoken
+click
+pytest
+pytest-asyncio
+hypothesis
+pytest-cov
+numpy
+
+[dev]
+black
+ruff
+mypy

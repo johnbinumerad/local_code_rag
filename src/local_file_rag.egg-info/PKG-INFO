@@ -1,0 +1,28 @@
+Metadata-Version: 2.4
+Name: local-file-rag
+Version: 0.1.0
+Summary: Local RAG system for semantic file search and retrieval
+Author-email: Developer <dev@example.com>
+License: MIT
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: faiss-cpu
+Requires-Dist: sentence-transformers
+Requires-Dist: tiktoken
+Requires-Dist: click
+Requires-Dist: pytest
+Requires-Dist: pytest-asyncio
+Requires-Dist: hypothesis
+Requires-Dist: pytest-cov
+Requires-Dist: numpy
+Provides-Extra: dev
+Requires-Dist: black; extra == "dev"
+Requires-Dist: ruff; extra == "dev"
+Requires-Dist: mypy; extra == "dev"
